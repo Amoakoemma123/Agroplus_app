@@ -1,0 +1,68 @@
+{
+  "project_info": {
+    "project_number": "1002836875668",
+    "project_id": "tomatoai-d949b",
+    "storage_bucket": "tomatoai-d949b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1002836875668:android:63a4a3cb300fe124a05781",
+        "android_client_info": {
+          "package_name": "com.example.agroplus_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1002836875668-3v4c6lif8id9imdeusjqacgkte5i9hco.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDgZQaG9ol5MZ6OeSGfv4upPeF3wulpQqY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1002836875668-3v4c6lif8id9imdeusjqacgkte5i9hco.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1002836875668:android:0d680849e9ea667ca05781",
+        "android_client_info": {
+          "package_name": "com.example.farmlynco"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1002836875668-3v4c6lif8id9imdeusjqacgkte5i9hco.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDgZQaG9ol5MZ6OeSGfv4upPeF3wulpQqY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1002836875668-3v4c6lif8id9imdeusjqacgkte5i9hco.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
